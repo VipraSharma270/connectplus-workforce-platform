@@ -39,4 +39,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - bcrypt password hashing
 - Face verification anti-replay and retry limits
 
-[1.0.0]: https://github.com/YOUR_USERNAME/connectplus-workforce-platform/releases/tag/v1.0.0
+[1.0.0]: https://github.com/VipraSharma270/connectplus-workforce-platform/releases/tag/v1.0.0

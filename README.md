@@ -171,7 +171,7 @@ flowchart LR
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/connectplus-workforce-platform.git
+git clone https://github.com/VipraSharma270/connectplus-workforce-platform.git
 cd connectplus-workforce-platform
 ```
 

@@ -11,7 +11,7 @@ Thank you for your interest in contributing! This document outlines how to get s
 ## Getting Started
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/connectplus-workforce-platform.git
+git clone https://github.com/VipraSharma270/connectplus-workforce-platform.git
 cd connectplus-workforce-platform
 npm run install:all
 
@@ -103,4 +103,4 @@ Be respectful, constructive, and inclusive. Harassment or discrimination will no
 
 ## Questions?
 
-Open a [GitHub Discussion](https://github.com/YOUR_USERNAME/connectplus-workforce-platform/discussions) or issue.
+Open a [GitHub Discussion](https://github.com/VipraSharma270/connectplus-workforce-platform/discussions) or issue.

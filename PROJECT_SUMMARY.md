@@ -104,7 +104,7 @@ The attendance module showcases practical GenAI deployment: prompt engineering f
 | Resource | Path |
 |----------|------|
 | Live demo | _Deploy and add URL_ |
-| Repository | `https://github.com/YOUR_USERNAME/connectplus-workforce-platform` |
+| Repository | `https://github.com/VipraSharma270/connectplus-workforce-platform` |
 | API docs | [README.md#api-overview](README.md#api-overview) |
 | Screenshot guide | [SCREENSHOT_GUIDE.md](SCREENSHOT_GUIDE.md) |
 
