@@ -1,0 +1,32 @@
+{
+  "name": "connectplus-workforce-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack employee performance and workforce management platform",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend --legacy-peer-deps",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "migrate": "npm run migrate --prefix backend",
+    "seed": "npm run seed --prefix backend",
+    "build": "npm run build --prefix frontend",
+    "test": "npm run test --prefix frontend",
+    "lint": "npm run lint --prefix frontend"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/connectplus-workforce-platform.git"
+  },
+  "keywords": [
+    "workforce-management",
+    "employee-performance",
+    "react",
+    "nodejs",
+    "postgresql",
+    "full-stack"
+  ],
+  "license": "MIT"
+}
